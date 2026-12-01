@@ -1,9 +1,8 @@
 <script lang="ts">
-	import { SectionHeadline, ExperienceTable } from '$components';
-	import photo from '$assets/about-me.webp';
-	import cv from '$assets/CV_Fabricio_Vargas.pdf';
+	import { SectionHeadline, ExperienceTable } from '#components';
+	import photo from '#assets/about-me.webp';
+	import cv from '#assets/CV_Fabricio_Vargas.pdf';
 	import Button from '../Button.svelte';
-	import { goto } from '$app/navigation';
 	import type { WorkExperience } from '../../types/sanity';
 
 	interface AboutProps {

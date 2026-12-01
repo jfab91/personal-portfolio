@@ -15,7 +15,7 @@
 		Past Work <br /> Experience
 	</h2>
 	<ul class="w-full md:order-1 md:w-1/2">
-		{#each experience as job}
+		{#each experience as job (job._id)}
 			<li class="work-item mb-0 border-b border-[#f0eded] pb-2">
 				<article>
 					<h3 class="mb-2 text-2xl leading-[1.3] font-medium">{job.title}</h3>

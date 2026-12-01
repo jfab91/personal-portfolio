@@ -1,6 +1,5 @@
 <script lang="ts">
-	import { goto } from '$app/navigation';
-	import { Button } from '$components';
+	import { Button } from '#components';
 	import { onMount } from 'svelte';
 
 	let visible = false;
@@ -23,17 +22,21 @@
 	<h3 class="text-2xl leading-[1.3]">Hello I'm Fabricio</h3>
 	<div class="bg-dark-gray mb-8 h-1 w-10"></div>
 	<h1 class="text-6xl leading-[1.1] font-bold md:text-6xl lg:text-[80px]">
-		{#each words1 as word, i}
+		{#each words1 as word, i (i)}
 			<span class="word inline-block" class:visible style="--delay: {i * 0.1}s">
 				{word}
-			</span>{' '}
+			</span>
+			<!-- eslint-disable-next-line svelte/no-useless-mustaches -- keeps the space between inline-block words -->
+			{' '}
 		{/each}
 	</h1>
 	<h1 class="text-dark-gray mb-8 text-6xl leading-[1.1] font-bold md:text-6xl lg:text-[80px]">
-		{#each words2 as word, i}
+		{#each words2 as word, i (i)}
 			<span class="word inline-block" class:visible style="--delay: {(words1.length + i) * 0.1}s">
 				{word}
-			</span>{' '}
+			</span>
+			<!-- eslint-disable-next-line svelte/no-useless-mustaches -- keeps the space between inline-block words -->
+			{' '}
 		{/each}
 	</h1>
 	<Button onclick={openLinkedIn}>Let's connect</Button>

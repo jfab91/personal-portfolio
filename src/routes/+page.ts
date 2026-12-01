@@ -1,5 +1,5 @@
 import type { PageLoad } from './$types';
-import sanityClient from '$lib/utils/sanity';
+import sanityClient from '#lib/utils/sanity.ts';
 import type { WorkExperience } from '../lib/types/sanity';
 
 export const load: PageLoad = async () => {

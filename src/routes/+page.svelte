@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { HeroSection, AboutSection, ExperienceTable } from '$components';
+	import { HeroSection, AboutSection } from '#components';
 
 	const { data } = $props();
-	let { experience } = data;
+	const { experience } = $derived(data);
 </script>
 
 <HeroSection />
